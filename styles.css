@@ -18,8 +18,8 @@ body {
 }
 
 button {
-  background: #6c63ff;
-  color: white;
+  background: #000000;
+  color: rgb(255, 255, 255);
   border: none;
   padding: 10px 20px;
 }
